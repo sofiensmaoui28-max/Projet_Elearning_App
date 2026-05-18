@@ -1,0 +1,12 @@
+# Spring Boot
+elearning-backend/target/
+elearning-backend/*.jar
+elearning-backend/*.war
+elearning-backend/.env
+elearning-backend/src/main/resources/application-prod.properties
+
+# Angular
+elearning-frontend/node_modules/
+elearning-frontend/dist/
+elearning-frontend/.angular/
+elearning-frontend/.env
